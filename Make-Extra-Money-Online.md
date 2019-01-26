@@ -6,7 +6,7 @@ Invariably they start to wonder whether it is actually possible to work online w
 
 Affiliate marketing is by far the most frequently used method of earning a living online. Basically you are a salesperson for a company earning a commission for every sale you make. The biggest advantage of this is that you are simply an agent for the company. You are not involved to any great degree - your job is simply to make sales to earn money. Once you have worked with a decent company for a time you build a good relationship with them which benefits you both.
 
-> “ You may also need to read about [Full forms in Hindi](https://www.indianmarketer.in) ”
+> “ You may also need to read about [https//wwww.indianmarketer.in Hindi](https://www.indianmarketer.in) ”
 
 A decent commission is between 50% and 75%, so avoid those who may offer anything much lower. You do not have to make any financial outlay so do not work with anyone who asks you for money.
 
@@ -17,4 +17,4 @@ There are many reasons why people want to earn money online, whether its just a 
 
 Research on these various methods to start to build up an understanding of what you need to know. Try www.warriorforum.com for starters, where many people who earn a living online post information. You will find lots of new ideas and can build your online business knowledge rapidly. You’ll find plenty of folk who will help you with any questions you have.
 
-> Want to get [Full forms](https://www.indianmarketer.in) of words in Hindi? Check out the https://www.indianmarketer.in
+> Want to get it in Hindi? Check out the https://www.indianmarketer.in
